@@ -1,176 +1,247 @@
 [
-  {
-    "name": "ラズベリー",
-    "age": "27",
-    "gender": "女",
-    "job": "傭兵",
-    "appearance": "赤いショートヘアー、筋肉質で日焼けした肌、やや高い身長。鎖鎧を着て、ブルマのような赤いボトムを履いている",
-    "personality": "落ち着いてストイック（斜に構えた皮肉屋ではない）",
-    "stats": {
-      "str": 4,
-      "mag": -4,
-      "agi": 2,
-      "int": 0,
-      "men": 3,
-      "dex": -2,
-      "cha": 2
-    },
-    "inventory": [
-      "マント",
-      "鎖の鎧",
-      "ラズベリーの剣",
-      "鉄の円盾"
-    ],
-    "skills": [
-      "傭兵の基本知識"
-    ],
-    "portrait": "raspberry.webp"
+ {
+  "name": "ラズベリー",
+  "age": "27",
+  "gender": "女",
+  "job": "傭兵",
+  "appearance": "赤いショートヘアー、筋肉質で日焼けした肌、やや高い身長。鎖鎧を着て、ブルマのような赤いボトムを履いている",
+  "personality": "落ち着いてストイック（斜に構えた皮肉屋ではない）",
+  "stats": {
+   "str": 4,
+   "mag": -4,
+   "agi": 2,
+   "int": 0,
+   "men": 3,
+   "dex": -2,
+   "cha": 2
   },
-  {
-    "name": "テトラ",
-    "age": "26",
-    "gender": "女",
-    "job": "貴族・教師",
-    "appearance": "水色のロングヘアー、銀色のメガネ、フォーマルなモノトーンの服",
-    "personality": "知的で冷静（感情のない人間ではない）",
-    "stats": {
-      "str": 2,
-      "mag": 4,
-      "agi": 2,
-      "int": 4,
-      "men": 3,
-      "dex": 0,
-      "cha": 1
-    },
-    "inventory": [
-      "鉄の棍",
-      "水筒",
-      "包帯"
-    ],
-    "skills": [],
-    "portrait": "tetra.webp"
+  "inventory": [
+   "マント",
+   "鎖の鎧",
+   "ラズベリーの剣",
+   "鉄の円盾"
+  ],
+  "skills": [
+   "傭兵の基本知識"
+  ],
+  "portrait": "raspberry.webp"
+ },
+ {
+  "name": "テトラ",
+  "age": "26",
+  "gender": "女",
+  "job": "貴族・教師",
+  "appearance": "水色のロングヘアー、銀色のメガネ、フォーマルなモノトーンの服",
+  "personality": "知的で冷静（感情のない人間ではない）",
+  "stats": {
+   "str": 2,
+   "mag": 4,
+   "agi": 2,
+   "int": 4,
+   "men": 3,
+   "dex": 0,
+   "cha": 1
   },
-  {
-    "name": "フォルヴェリア",
-    "age": "中年",
-    "gender": "男",
-    "job": "六大魔将第3席",
-    "appearance": "黒い長髪、顎髭、赤い瞳。高身長で、上品な服を着ている",
-    "personality": "掴みどころのない自由人。女と酒が好き",
-    "stats": {
-      "str": 3,
-      "mag": 1,
-      "agi": 4,
-      "int": 2,
-      "men": 4,
-      "dex": 1,
-      "cha": 3
-    },
-    "inventory": [],
-    "skills": [],
-    "portrait": "folvelia.webp",
-    "bgm": "bgm-folvelia.mp3"
+  "inventory": [
+   "鉄の棍",
+   "水筒",
+   "包帯"
+  ],
+  "skills": [],
+  "portrait": "tetra.webp"
+ },
+ {
+  "name": "フォルヴェリア",
+  "age": "中年",
+  "gender": "男",
+  "job": "六大魔将第3席",
+  "appearance": "黒い長髪、顎髭、赤い瞳。高身長で、上品な服を着ている",
+  "personality": "掴みどころのない自由人。女と酒が好き",
+  "stats": {
+   "str": 3,
+   "mag": 1,
+   "agi": 4,
+   "int": 2,
+   "men": 4,
+   "dex": 1,
+   "cha": 3
   },
-  {
-    "name": "バルム",
-    "age": "22",
-    "gender": "男",
-    "job": "元農民の旅人",
-    "appearance": "無造作ヘアー、上品な服を着ている",
-    "personality": "面倒くさがりで朝に弱い。温和で中立的。夜になるとやる気が出てくる",
-    "stats": {
-      "str": 1,
-      "mag": -1,
-      "agi": 3,
-      "int": 0,
-      "men": 2,
-      "dex": 2,
-      "cha": 2
-    },
-    "inventory": [
-      "鉄の双剣「ロブ」",
-      "水筒"
-    ],
-    "skills": [
-      "治癒魔法",
-      "身体強化魔法（心臓に負担がかかる）"
-    ],
-    "portrait": "balm.webp"
+  "inventory": [],
+  "skills": [],
+  "portrait": "folvelia.webp",
+  "bgm": "bgm-folvelia.mp3",
+  "neverCompanion": true
+ },
+ {
+  "name": "バルム",
+  "age": "22",
+  "gender": "男",
+  "job": "元農民の旅人",
+  "appearance": "無造作ヘアー、上品な服を着ている",
+  "personality": "面倒くさがりで朝に弱い。温和で中立的。夜になるとやる気が出てくる",
+  "stats": {
+   "str": 1,
+   "mag": -1,
+   "agi": 3,
+   "int": 0,
+   "men": 2,
+   "dex": 2,
+   "cha": 2
   },
-  {
-    "name": "ケルバー",
-    "age": "24",
-    "gender": "男",
-    "job": "農民・門番",
-    "appearance": "筋骨隆々、赤い短髪、赤い瞳、高身長",
-    "personality": "ムードメーカー。女性を意識しやすい。兄貴分",
-    "stats": {
-      "str": 4,
-      "mag": -3,
-      "agi": 2,
-      "int": -1,
-      "men": 1,
-      "dex": -2,
-      "cha": 1
-    },
-    "inventory": [
-      "鉄の槍",
-      "鉄の盾",
-      "鉄のハーフプレート",
-      "旅用マント",
-      "干し肉"
-    ],
-    "skills": [],
-    "portrait": "kerber.webp"
+  "inventory": [
+   "鉄の双剣「ロブ」",
+   "水筒"
+  ],
+  "skills": [
+   "治癒魔法",
+   "身体強化魔法（心臓に負担がかかる）"
+  ],
+  "portrait": "balm.webp"
+ },
+ {
+  "name": "ケルバー",
+  "age": "24",
+  "gender": "男",
+  "job": "農民・門番",
+  "appearance": "筋骨隆々、赤い短髪、赤い瞳、高身長",
+  "personality": "ムードメーカー。女性を意識しやすい。兄貴分",
+  "stats": {
+   "str": 4,
+   "mag": -3,
+   "agi": 2,
+   "int": -1,
+   "men": 1,
+   "dex": -2,
+   "cha": 1
   },
-  {
-    "name": "もなか",
-    "age": "18",
-    "gender": "女",
-    "job": "旅商人",
-    "appearance": "ピンクのポニーテール、飾り気のない服装",
-    "personality": "明るい。まず行動したがる。リーダーシップ",
-    "stats": {
-      "str": 1,
-      "mag": -3,
-      "agi": 1,
-      "int": 1,
-      "men": 1,
-      "dex": 0,
-      "cha": 0
-    },
-    "inventory": [
-      "鉄の槍",
-      "革の盾",
-      "革鎧",
-      "荷車",
-      "干し肉",
-      "水筒"
-    ],
-    "skills": [],
-    "portrait": "monaka.webp"
+  "inventory": [
+   "鉄の槍",
+   "鉄の盾",
+   "鉄のハーフプレート",
+   "旅用マント",
+   "干し肉"
+  ],
+  "skills": [],
+  "portrait": "kerber.webp"
+ },
+ {
+  "name": "もなか",
+  "age": "18",
+  "gender": "女",
+  "job": "旅商人",
+  "appearance": "ピンクのポニーテール、飾り気のない服装",
+  "personality": "明るい。まず行動したがる。リーダーシップ",
+  "stats": {
+   "str": 1,
+   "mag": -3,
+   "agi": 1,
+   "int": 1,
+   "men": 1,
+   "dex": 0,
+   "cha": 0
   },
-  {
-    "name": "アン",
-    "age": "18",
-    "gender": "女",
-    "job": "ゲヘナの戦士",
-    "appearance": "赤い瞳。密着した黒い服の上に黒いビキニアーマーを着けている",
-    "personality": "魔王を崇拝。世間・常識知らず。強気、自信家",
-    "stats": {
-      "str": 2,
-      "mag": -1,
-      "agi": 3,
-      "int": -1,
-      "men": 2,
-      "dex": -1,
-      "cha": 2
-    },
-    "inventory": [
-      "光魔法の剣"
-    ],
-    "skills": [],
-    "portrait": "an.webp",
-    "bgm": "bgm-an.mp3"
-  }
+  "inventory": [
+   "鉄の槍",
+   "革の盾",
+   "革鎧",
+   "荷車",
+   "干し肉",
+   "水筒"
+  ],
+  "skills": [],
+  "portrait": "monaka.webp"
+ },
+ {
+  "name": "アン",
+  "age": "18",
+  "gender": "女",
+  "job": "ゲヘナの戦士",
+  "appearance": "赤い瞳。密着した黒い服の上に黒いビキニアーマーを着けている",
+  "personality": "魔王を崇拝。世間・常識知らず。強気、自信家",
+  "stats": {
+   "str": 2,
+   "mag": -1,
+   "agi": 3,
+   "int": -1,
+   "men": 2,
+   "dex": -1,
+   "cha": 2
+  },
+  "inventory": [
+   "光魔法の剣"
+  ],
+  "skills": [],
+  "portrait": "an.webp",
+  "bgm": "bgm-an.mp3",
+  "neverCompanion": true
+ },
+ {
+  "name": "オブルータ",
+  "age": "",
+  "gender": "男",
+  "job": "六大魔将第1席",
+  "appearance": "赤い瞳。筋骨隆々で大柄。高価な服装にマント",
+  "personality": "強気。部下思い。落ち着いている。ニグレオスを尊敬している",
+  "stats": {
+   "str": 4,
+   "mag": 4,
+   "agi": 3,
+   "int": 2,
+   "men": 3,
+   "dex": -1,
+   "cha": 3
+  },
+  "inventory": [],
+  "skills": [],
+  "portrait": "obruta.webp",
+  "neverCompanion": true,
+  "highMagicProficiency": 30
+ },
+ {
+  "name": "ニグレオス",
+  "age": "",
+  "gender": "男",
+  "job": "ゲヘナ魔王",
+  "appearance": "赤い瞳。顎髭。筋骨隆々で大柄",
+  "personality": "強気で自信家。基本的に機嫌はいい。戦いが好き",
+  "stats": {
+   "str": 4,
+   "mag": 3,
+   "agi": 3,
+   "int": 0,
+   "men": 3,
+   "dex": -2,
+   "cha": 4
+  },
+  "inventory": [
+   "漆黒の魔剣（バスタードソード）"
+  ],
+  "skills": [],
+  "portrait": "nigreos.webp",
+  "neverCompanion": true
+ },
+ {
+  "name": "モレスタス",
+  "age": "",
+  "gender": "男",
+  "job": "闇医者",
+  "appearance": "赤い瞳。尖った鼻。過労による隈と皺。細身の剣を佩く",
+  "personality": "落ち着いている。非人道的。人体実験が好き。認められて成り上がりたい",
+  "stats": {
+   "str": 1,
+   "mag": 3,
+   "agi": 2,
+   "int": 4,
+   "men": 3,
+   "dex": 4,
+   "cha": -1
+  },
+  "inventory": [
+   "細身の剣"
+  ],
+  "skills": [],
+  "portrait": "molestas.webp",
+  "neverCompanion": true,
+  "bgm": "bgm-molestas.mp3"
+ }
 ]
