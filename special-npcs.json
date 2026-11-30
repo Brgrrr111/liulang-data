@@ -243,5 +243,29 @@
   "portrait": "molestas.webp",
   "neverCompanion": true,
   "bgm": "bgm-molestas.mp3"
+ },
+ {
+  "name": "アルマ",
+  "age": "21",
+  "gender": "男",
+  "job": "六大魔将第2席（魔剣士）",
+  "appearance": "赤い瞳。黒い髪。黒い服",
+  "personality": "自信家。クール。高揚すると驕り高ぶる。剣の腕だけで成り上がった",
+  "stats": {
+   "str": 2,
+   "mag": -3,
+   "agi": 3,
+   "int": 0,
+   "men": 2,
+   "dex": 1,
+   "cha": 1
+  },
+  "inventory": [
+   "漆黒の魔剣",
+   "黒のハーフプレート"
+  ],
+  "skills": [],
+  "portrait": "alma.webp",
+  "noAutoCompanion": true
  }
 ]
