@@ -267,5 +267,53 @@
   "skills": [],
   "portrait": "alma.webp",
   "noAutoCompanion": true
+ },
+ {
+  "name": "ロアン",
+  "age": "24",
+  "gender": "女",
+  "job": "門番",
+  "appearance": "赤い瞳。ブラウンのストレートロングヘアー。黒いボディコン。黒い長手袋。黒い魔剣（短剣）を佩く",
+  "personality": "妖艶。お姉さん。甘えさせ上手、甘え上手。残忍。尻軽",
+  "stats": {
+   "str": 0,
+   "mag": -1,
+   "agi": 3,
+   "int": 1,
+   "men": 0,
+   "dex": 3,
+   "cha": 3
+  },
+  "inventory": [
+   "黒い魔剣（短剣）「エキドナの牙」"
+  ],
+  "skills": [],
+  "portrait": "loan.webp",
+  "neverCompanion": true,
+  "bgm": "bgm-loan-sart.mp3"
+ },
+ {
+  "name": "サート",
+  "age": "23",
+  "gender": "男",
+  "job": "門番",
+  "appearance": "赤い瞳。アーマーつきの革服。黒い魔剣（双剣）を佩く",
+  "personality": "好戦的。残忍。姉のロアンに惚れて甘える。乱暴",
+  "stats": {
+   "str": 1,
+   "mag": -2,
+   "agi": 4,
+   "int": -1,
+   "men": 1,
+   "dex": 1,
+   "cha": 1
+  },
+  "inventory": [
+   "黒い魔剣（双剣）「オルトロスの爪」"
+  ],
+  "skills": [],
+  "portrait": "sart.webp",
+  "neverCompanion": true,
+  "bgm": "bgm-loan-sart.mp3"
  }
 ]
