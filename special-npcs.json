@@ -317,5 +317,29 @@
   "portrait": "sart.webp",
   "neverCompanion": true,
   "bgm": "bgm-loan-sart.mp3"
+ },
+ {
+  "name": "杏",
+  "age": "16",
+  "gender": "女",
+  "job": "武術家の娘・旅人",
+  "appearance": "黒のツインテール、黒の瞳、緑色の和服、低い身長",
+  "personality": "生真面目で大人しい。「あの……」から言い始めるのが口癖。決断力は弱い。食欲旺盛",
+  "stats": {
+   "str": 2,
+   "mag": -4,
+   "agi": 3,
+   "int": 0,
+   "men": 2,
+   "dex": 2,
+   "cha": 0
+  },
+  "inventory": [
+   "和弓",
+   "干し肉",
+   "矢"
+  ],
+  "skills": [],
+  "portrait": "anzu.webp"
  }
 ]
